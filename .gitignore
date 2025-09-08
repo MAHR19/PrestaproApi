@@ -1,0 +1,63 @@
+## Archivos de compilación ##
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+
+## Publicaciones ##
+out/
+publish/
+
+## Archivos de usuario de VS/VSCode ##
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+.vscode/
+.vs/
+
+## Dependencias ##
+packages/
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+## Archivos temporales ##
+*.tmp
+*.temp
+*.log
+*.cache
+*.diff
+*.patch
+
+## Configuración de entorno ##
+appsettings.*.json
+secrets.json
+
+## Sistema ##
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## Archivos de test/coverage ##
+*.coverage
+*.coveragexml
+TestResult*/
+Coverage*/
+*.trx
+
+## Docker / contenedores ##
+docker-compose.override.yml
+.docker/
+
+## Rider / JetBrains ##
+.idea/
+*.iml
+
+## Otros ##
+*.db
+*.mdf
+*.ldf

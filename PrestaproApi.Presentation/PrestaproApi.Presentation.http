@@ -1,0 +1,6 @@
+@PrestaproApi.Presentation_HostAddress = http://localhost:5255
+
+GET {{PrestaproApi.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
